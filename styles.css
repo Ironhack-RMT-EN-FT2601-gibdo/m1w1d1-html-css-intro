@@ -1,0 +1,71 @@
+body {
+  background-color: bisque;
+}
+
+h1 {
+  color: blue;
+}
+
+h1 {
+  color: orange;
+}
+
+#main-title {
+  color: purple;
+}
+
+.blue-title {
+  color: darkblue;
+}
+
+/* 
+1. inline style
+2. id
+3. classes
+4. tag
+5. attributes
+*/
+ 
+
+
+#movie-section ul li {
+  color: darkblue;
+}
+
+#series-section ul li {
+  color: darkcyan;
+}
+
+#videogame-section ul li {
+  color: darkmagenta;
+}
+
+.title {
+  background-color: rgb(40, 76, 76);
+  text-shadow: 4px 2px 2px #1C6EA4;
+  font-size: 30px;
+}
+
+/* BOX MODEL */
+
+.container {
+  border-style: dotted;
+  border-width: 5px;
+  border-color: darkgreen;
+
+  /* border: 5px solid darkgreen; */
+
+  /* padding: 20px;
+
+  padding-top: 10px;
+  padding-left: 15px; */
+
+  padding: 5px 0px 20px 15px;
+
+  margin: 50px;
+
+  border-radius: 5px;
+
+  background-image: url("./bg.avif");
+
+}
